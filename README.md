@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Building AI-first web products and startup experiments<br><br>👯 Open to collaborating on product-focused AI applications<br><br>🌱 Currently learning scalable backend systems and machine learning engineering<br><br>💬 Ask me about product management, AI workflows, React, and startup execution<br><br>⚡ Top 5 at a Google Gen AI Hackathon
+🔭 Building AI-first web products and startup experiments<br><br>👯 Open to collaborating on product-focused AI applications<br><br>🌱 Currently learning scalable backend systems and machine learning engineering<br><br>💬 Ask me about product management, AI workflows, Cyber and Networks Or startup execution<br><br>⚡ Top 5 at a Google Gen AI Hackathon
 
 
 ## 🌐 Socials:
